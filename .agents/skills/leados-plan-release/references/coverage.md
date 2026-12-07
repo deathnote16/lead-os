@@ -1,0 +1,13 @@
+# LeadOS milestone and acceptance map
+
+The source set is Revision 2 of 01 LeadOS Project Research (R), 02 LeadOS Tech Stack (T), and 03 LeadOS Development MVP (M). Page numbers below are PDF pages. Treat draft proposals and unmeasured goals as such.
+
+| Milestone | Features and skill owners | Release evidence |
+| --- | --- | --- |
+| Phase 0 (M2, R2â€“3, R6, T3â€“4) | `$leados-plan-release` owns pilot, source feasibility and benchmark. `$leados-import-research` owns candidate schema, external prompt and evidence review. | One segment, 50 manually checked candidates, documented source rights, benchmark and decision against proposed targets. |
+| MVP 1.0 (M3, R3â€“5, T1â€“3, T5â€“6) | `$leados-import-research` owns manual intake, prompt builder, JSON/CSV import, preview, deduplication, validation, evidence, scoring, import history, and export. `$leados-build-crm` owns auth and workspace isolation, business/contact and lead/deal records, lead directory and profile, pipeline and history, manual activities, pitch drafts and dashboard. | Complete external research through CRM review and draft with no API credentials. |
+| MVP 1.1 (M4, R1, R4â€“6, T1, T4â€“6) | `$leados-run-ai-research` owns settings, AI Lead Finder, campaign configuration, search and structured output, jobs and cancellation, partial results, retries, usage and budget controls. Shared processing remains with `$leados-import-research`. | Compare with Phase 0 external benchmark, measure cost per qualified lead, exercise provider failure and confirm partial results and repeat runs preserve data correctly. |
+| MVP 2.0 (M5, R5, T5) | `$leados-integrate-communications` owns Gmail sends and reply sync, Calendar and Meet, Drive and Docs, supported Messenger, unified inbox, AI reply and engagement suggestions, follow-up reminders and eligible approved sends, and suppression. | Verify provider rules and workspace access. Exercise opt-out, approval, sync and fallback before enabling live actions. |
+| MVP 3.0 (M6, R3, R5) | `$leados-automate-sales` owns scheduled discovery, quotas and stops, multi-service rules, sales analytics, proposal drafts, agent monitoring and follow-up intelligence. | Verify stop and quota controls, metric reconciliation, execution tracing and review/eligibility controls. |
+
+Use R1 and M1 for milestone sequencing and T1â€“2 and T5â€“6 for cross-cutting architecture. R2 identifies Clay, Apollo, Instantly, Twenty and n8n as research references for enrichment, contact discovery, email workflows, CRM and workflow automation. The draft provides no independent provider or performance benchmark. For release, record actual acceptance results, missing evidence, affected milestone and any required provider, cost, privacy or source-rights checks.
